@@ -1,0 +1,5 @@
+    "pizza": 5,
+    "burger": 3,
+    "biryani": 10,
+    "dosa": 2,
+    "pasta": 0
